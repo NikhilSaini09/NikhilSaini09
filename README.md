@@ -32,7 +32,7 @@ I am a software developer and engineering student focused on algorithmic optimiz
 
 ### 📊 GitHub Activity
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=NikhilSaini09&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=NikhilSaini09&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true)
 
