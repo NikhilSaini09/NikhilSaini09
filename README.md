@@ -25,10 +25,16 @@ I am a software developer and engineering student focused on algorithmic optimiz
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 📊 GitHub Activity
+<!-- ### 📊 GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NikhilSaini09&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true) -->
+
+### 📊 GitHub Activity
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=NikhilSaini09&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true)
 
 ### 📫 Get in touch
 * **Email:** nikhil1010saini@gmail.com
