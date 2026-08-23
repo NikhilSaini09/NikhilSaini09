@@ -2,12 +2,12 @@
 
 I am a software developer and engineering student focused on algorithmic optimization, full-stack web development, cloud architecture, and complex system design.
 
-### 🚀 What I'm currently working on
+### What I'm currently working on
 * Solving complex algorithmic challenges (Dynamic Programming, Graph Theory, Bit Manipulation) primarily using **C++**.
 * Architecting **Full-Stack Web Applications**, building scalable backend APIs, managing databases, and creating responsive frontends.
 * Exploring cloud infrastructure, network security, and distributed systems, specifically leveraging **AWS** services.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Core & Backend:**
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -30,12 +30,12 @@ I am a software developer and engineering student focused on algorithmic optimiz
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NikhilSaini09&show_icons=true&theme=radical&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true) -->
 
-### 📊 GitHub Activity
+### GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=NikhilSaini09&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NikhilSaini09&layout=compact&theme=radical&hide_border=true)
 
-### 📫 Get in touch
+### Get in touch
 * **Email:** nikhil1010saini@gmail.com
 * **LinkedIn:** [Nikhil Saini](https://www.linkedin.com/in/nikhil-saini-b252491ba/)
